@@ -25,6 +25,14 @@ html, body{
     background-color: black;
 }
 
+.hero1 p {
+    position: absolute;
+    color: white;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
 .navbar{
     height: 100%;
     background-color: grey;
