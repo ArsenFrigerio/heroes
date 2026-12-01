@@ -44,3 +44,7 @@ html, body{
     align-items: center;
     margin-left: 85%;
 }
+
+.nav-links{
+    font-size: 2rem;
+}
