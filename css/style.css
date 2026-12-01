@@ -70,3 +70,21 @@ filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#406339", en
     align-items: center;
     flex: 3;
 }
+
+.hero2 h1 {
+    font-size: 6rem;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    color: white;
+}
+
+.hero2 p {
+    position: absolute;
+    font-size: 2rem;
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 20rem;
+}
