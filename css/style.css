@@ -51,7 +51,15 @@ html, body{
 
 .hero2{
     height:100%;
-    background-image: url("../images/Screenshot\ 2026-06-23\ 085601.png");
+    background: hsla(110, 27%, 31%, 1);
+
+background: radial-gradient(circle, hsla(110, 27%, 31%, 1) 0%, hsla(0, 0%, 0%, 1) 40%, hsla(16, 34%, 19%, 1) 91%);
+
+background: -moz-radial-gradient(circle, hsla(110, 27%, 31%, 1) 0%, hsla(0, 0%, 0%, 1) 40%, hsla(16, 34%, 19%, 1) 91%);
+
+background: -webkit-radial-gradient(circle, hsla(110, 27%, 31%, 1) 0%, hsla(0, 0%, 0%, 1) 40%, hsla(16, 34%, 19%, 1) 91%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#406339", endColorstr="#000000", GradientType=1 );;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
